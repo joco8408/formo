@@ -68,13 +68,16 @@
   Gespeichert werden bei Google Firebase (Firebase Authentication und Cloud Firestore) im Rechenzentrum Zürich (europe-west6):</p>
   <ul>
     <li>eine zufällige Benutzer-ID von Firebase und der Name, den du wählst,</li>
-    <li>dein Freundes-Code und die Liste deiner Freunde,</li>
+    <li>dein Freundes-Code, die Liste deiner Freunde, offene Freundschaftsanfragen (Name und Code der anfragenden Person) und die Liste der Personen, die du blockiert hast,</li>
     <li>Zusammenfassungen deiner Trainings der letzten 14 Tage: Art (Gym, Lauf, Spaziergang), Titel, Startzeit, Dauer, bei Läufen Strecke und Laufzeit, bei Gym-Trainings Anzahl Sätze, bewegtes Gewicht und Übungen mit neuem Rekord – das gilt auch für Läufe, die Formo aus Apple Health übernommen hat,</li>
     <li>deine Wochenzahlen (Gym-Einheiten, Lauf-Kilometer, Tage-Serie), Duelle und wer welches Training angefeuert hat.</li>
   </ul>
   <p><strong>Nicht</strong> übertragen werden GPS-Strecken, einzelne Sätze und Gewichte, Puls, Kalorien, Körpergewicht, Schlaf und alle anderen Gesundheits- und Vitalwerte.
-  Sehen können diese Zusammenfassungen nur du und Freunde, die deinen Code eingegeben oder deren Code du eingegeben hast; Firebase-Sicherheitsregeln setzen das auf dem Server durch.</p>
-  <p>Du kannst einzelne Trainings ausblenden („Mit Freunden teilen“ in der Trainingsansicht), das Teilen ganz abschalten, Freunde entfernen und in den Einstellungen dein <strong>Konto löschen</strong> – dann werden Profil, geteilte Trainings, Freundschaften und Duelle auf dem Server gelöscht und die Anmeldung bei Apple widerrufen.
+  Sehen können diese Zusammenfassungen nur du und deine Freunde. Freund wird man nur, wenn eine Seite den Code der anderen eingibt und die andere die Anfrage bestätigt; Firebase-Sicherheitsregeln setzen das auf dem Server durch.
+  Damit nur die echte Formo-App auf den Server zugreift, prüft Firebase App Check die App mit Apples App Attest; dabei wird kein Inhalt deiner Trainings übertragen.</p>
+  <p><strong>Melden und Blockieren:</strong> Du kannst Namen oder geteilte Trainings anderer Personen melden und Personen blockieren. Eine Meldung speichert deine Benutzer-ID, die der gemeldeten Person, den Grund, gegebenenfalls das betroffene Training und die Zeit; ich prüfe Meldungen und entferne anstößige Inhalte oder Konten. Gemeldete Inhalte siehst du sofort nicht mehr.
+  Blockierte Personen können dir keine Anfragen mehr schicken; eine bestehende Freundschaft und gemeinsame Duelle werden dabei aufgelöst. Namen werden zudem beim Anlegen auf anstößige Wörter geprüft.</p>
+  <p>Du kannst einzelne Trainings ausblenden („Mit Freunden teilen“ in der Trainingsansicht), das Teilen ganz abschalten, Freunde entfernen und in den Einstellungen dein <strong>Konto löschen</strong> – dann werden Profil, geteilte Trainings, Freundschaften, Anfragen, Blockierliste und Duelle auf dem Server gelöscht und die Anmeldung bei Apple widerrufen.
   Google verarbeitet die Daten als Auftragsverarbeiter; es gelten die <a href="https://firebase.google.com/support/privacy">Datenschutzhinweise von Firebase</a>. Für Firebase Authentication kann Google technische Daten (z. B. IP-Adresse) auch ausserhalb der Schweiz verarbeiten.
   Rechtsgrundlage ist deine Einwilligung durch die Anmeldung; du kannst sie jederzeit durch Löschen des Kontos widerrufen.</p>
 
@@ -155,13 +158,16 @@
   The following is stored with Google Firebase (Firebase Authentication and Cloud Firestore) in the Zurich data centre (europe-west6):</p>
   <ul>
     <li>a random Firebase user ID and the name you choose,</li>
-    <li>your friend code and your list of friends,</li>
+    <li>your friend code, your list of friends, pending friend requests (name and code of the person asking) and the list of people you have blocked,</li>
     <li>summaries of your workouts from the last 14 days: type (gym, run, walk), title, start time, duration, for runs distance and moving time, for gym workouts number of sets, weight moved and exercises with a new record – this also applies to runs Formo imported from Apple Health,</li>
     <li>your weekly numbers (gym sessions, running kilometres, day streak), duels and who cheered which workout.</li>
   </ul>
   <p><strong>Not</strong> transmitted: GPS routes, individual sets and weights, heart rate, calories, body weight, sleep and all other health and vital data.
-  Only you and friends who entered your code (or whose code you entered) can see these summaries; Firebase security rules enforce this on the server.</p>
-  <p>You can hide individual workouts (“Share with friends” on the workout page), turn sharing off entirely, remove friends and <strong>delete your account</strong> in Settings – this deletes your profile, shared workouts, friendships and duels from the server and revokes the Sign in with Apple authorisation.
+  Only you and your friends can see these summaries. People become friends only when one enters the other's code and the other confirms the request; Firebase security rules enforce this on the server.
+  To make sure only the genuine Formo app reaches the server, Firebase App Check verifies the app using Apple's App Attest; no workout content is transmitted for this.</p>
+  <p><strong>Reporting and blocking:</strong> You can report other people's names or shared workouts and block people. A report stores your user ID, the reported person's ID, the reason, the workout concerned (if any) and the time; I review reports and remove objectionable content or accounts. Reported content disappears for you immediately.
+  Blocked people can no longer send you requests; an existing friendship and shared duels are ended. Names are also checked for offensive words when they are created.</p>
+  <p>You can hide individual workouts (“Share with friends” on the workout page), turn sharing off entirely, remove friends and <strong>delete your account</strong> in Settings – this deletes your profile, shared workouts, friendships, requests, block list and duels from the server and revokes the Sign in with Apple authorisation.
   Google processes the data on my behalf; the <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a> applies. For Firebase Authentication, Google may process technical data (e.g. IP address) outside Switzerland.
   The legal basis is your consent by signing up; you can withdraw it at any time by deleting your account.</p>
 
